@@ -2,11 +2,7 @@
 # Licensed under the MIT license.
 
 name: PowerShell Daily
-on:
-    schedule:
-    # At 13:00 UTC every day.
-    - cron:  '0 13 * * *'
-
+on: workflow_dispatch
 defaults:
   run:
     shell: pwsh
